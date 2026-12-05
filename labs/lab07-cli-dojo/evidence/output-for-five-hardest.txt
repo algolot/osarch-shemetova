@@ -1,0 +1,119 @@
+=== Challenge 7 ===
+3441
+=== 13: Find PID listening on port 135 ===
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       572
+  TCP    [::]:135               [::]:0                 LISTENING       572
+=== 17: Files modified in the last 7 days ===
+
+"C:\Windows\Logs\IsolationSession.log"
+"C:\Windows\Logs\StorGroupPolicy.log"
+"C:\Windows\Logs\CBS\CBS.log"
+"C:\Windows\Logs\CBS\CbsPersist_20261204091845.log"
+"C:\Windows\Logs\CBS\container.etl"
+"C:\Windows\Logs\CBS\FilterList.log"
+"C:\Windows\Logs\DISM\dism.log"
+"C:\Windows\Logs\MeasuredBoot\0000000011-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000011-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000012-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000012-0000000000.log"
+"C:\Windows\Logs\MeasuredBoot\0000000013-0000000000.json"
+"C:\Windows\Logs\MeasuredBoot\0000000013-0000000000.log"
+"C:\Windows\Logs\MoSetup\ActionList.xml"
+"C:\Windows\Logs\MoSetup\DeviceInventory.xml"
+"C:\Windows\Logs\MoSetup\PFL_Package_for_RollupFix~~amd64~~26100.9974.1.23.xml"
+"C:\Windows\Logs\MoSetup\UpdateAgent.log"
+"C:\Windows\Logs\MoSetup\UpdateAgent.Old.log"
+"C:\Windows\Logs\NetSetup\service.0.etl"
+"C:\Windows\Logs\SetupRecoveryDataTask\diagerr.xml"
+"C:\Windows\Logs\SetupRecoveryDataTask\diagwrn.xml"
+"C:\Windows\Logs\SetupRecoveryDataTask\setupact.log"
+"C:\Windows\Logs\SIH\SIH.20261204.141204.269.1.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_080936_537.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_081204_336.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_081651_415.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_081857_952.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_082427_139.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_082732_679.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_082958_121.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_083219_668.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_083321_264.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_083449_750.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_090518_544.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_090625_250.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_092347_915.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_095944_691.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_100227_587.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_101012_663.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_101430_601.etl"
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_101846_857.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.140956.698.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.141146.458.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.141656.142.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.141656.142.2.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.141656.142.3.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.141656.142.4.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.141656.142.5.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.150518.677.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.150518.677.2.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.150518.677.3.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.1.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.2.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.3.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.4.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.5.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.6.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.7.etl"
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.155937.523.8.etl"
+"C:\Windows\Logs\WinREAgent\diagerr.xml"
+"C:\Windows\Logs\WinREAgent\diagwrn.xml"
+"C:\Windows\Logs\WinREAgent\setupact.log"
+=== 19: Robocopy mirror excluding TXT files ===
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, December 4, 2026 4:20:43 PM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+
+Exc Files : *.txt
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+                           9    C:\dojo\
+            New File                   0        cd
+            New File                   0        dir
+            New File                   0        echo
+            New File                   0        mkdir
+            New File                   0        start
+            New File                   0        taskkill
+            New File                   0        time
+            New File                   0        type
+                           0    C:\dojo\a\
+                           0    C:\dojo\a\b\
+                           0    C:\dojo\a\b\c\
+                           1    C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :        10         8         2         0         0         0
+   Bytes :     3.9 k         0     3.9 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Friday, December 4, 2026 4:20:43 PM
+
+=== 20: Verify protected system files ===
+
+Beginning system scan.  This process will take some time.
+
+Beginning verification phase of system scan.
+Verification 100% complete.
+
+Windows Resource Protection did not find any integrity violations.
+
