@@ -1,6 +1,6 @@
 # Lab 7 — CLI dojo
 
-Pair shemetova  shemetova · Started 1418 · Finished 1624
+Pair shemetova  shemetova · Started 14:18 · Finished 16:24
 
 | # | Challenge | Command | Time |
 |---|-----------|---------|------|
