@@ -36,6 +36,6 @@ This script replaces typing the full `ssh bandit<N>@bandit.labs.overthewire.org 
 - During Level `12 → 13`, after unpacking `data5.bin` with `tar -xf data5.bin`, I ran `mv data5.bin data5.bz2 && bzip2 -d data5.bz2` and got `bzip2: data5.bz2 is not a bzip2 file.` The error happened because `data5.bin` was the already-extracted `tar` archive, whereas `bzip2` compression belonged to the newly unpacked `data6.bin` file. Running `ls -la` after every `tar -xf` and verifying the new filename with `file` resolved the issue.
 
 ## Evidence
-- evidence/script-run-level-5.txt — the script connecting as bandit5
-- evidence/script-run-no-argument.txt — the refusal and its exit code
-- evidence/shellcheck-clean.txt — ShellCheck with no findings
+- [evidence/script-run-level-5.txt](evidence/script-run-level-5.txt) — the script connecting as bandit5
+- [evidence/script-run-no-argument.txt](evidence/script-run-no-argument.txt) — the refusal and its exit code
+- [evidence/shellcheck-clean.txt](evidence/shellcheck-clean.txt) — ShellCheck with no findings
