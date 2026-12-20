@@ -1,0 +1,692 @@
+C:\Windows\System32>netsh advfirewall show allprofiles
+
+Domain Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Private Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Public Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+Ok.
+
+
+C:\Windows\System32>netsh advfirewall show allprofiles
+
+Domain Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Private Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Public Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+Ok.
+
+
+C:\Windows\System32>netsh advfirewall firewall show rule name=all | findstr /i "SMB File"
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Public
+Rule Name:                            @{MicrosoftWindows.Client.FileExp_1000.26100.12.0_x64__cw5n1h2txyewy?ms-resource://MicrosoftWindows.Client.FileExp/Resources/ProductPkgDisplayName}
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (Restrictive) (Echo Request - ICMPv6-In)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (LLMNR-UDP-Out)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (LLMNR-UDP-In)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv4-In)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Datagram-In)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Name-Out)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv6-In)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (Restrictive) (Echo Request - ICMPv4-Out)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (Restrictive) (Spooler Service - RPC-EPMAP)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv6-In)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Session-Out)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (NB-Datagram-Out)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Restrictive) (Echo Request - ICMPv4-In)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (Spooler Service Worker - RPC)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv6-Out)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (SMB-In)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (Restrictive) (SMB-Out)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (SMB-In)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (Restrictive) (Spooler Service Worker - RPC)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv4-In)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Session-In)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Restrictive) (Spooler Service - RPC)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (NB-Name-In)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv6-Out)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Spooler Service - RPC-EPMAP)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Restrictive) (LLMNR-UDP-Out)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (Restrictive) (LLMNR-UDP-In)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (NB-Session-Out)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (NB-Name-In)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Datagram-In)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Spooler Service Worker - RPC)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Restrictive) (SMB-In)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (SMB-Out)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv4-Out)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (SMB-Out)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Name-Out)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing (Echo Request - ICMPv4-Out)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Spooler Service - RPC)
+Profiles:                             Private,Public
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Datagram-Out)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (NB-Session-In)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Restrictive) (Echo Request - ICMPv6-Out)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing (Restrictive)
+Rule Name:                            File and Printer Sharing (Spooler Service - RPC)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Rule Name:                            File and Printer Sharing (Spooler Service - RPC-EPMAP)
+Profiles:                             Domain
+Grouping:                             File and Printer Sharing
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Public
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Private
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Rule Name:                            File and Printer Sharing over SMBDirect (iWARP-In)
+Profiles:                             Domain,Private,Public
+Grouping:                             File and Printer Sharing over SMBDirect
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Public
+Profiles:                             Private
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Private
+Profiles:                             Private,Public
+Profiles:                             Domain,Public
+Profiles:                             Private,Public
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private
+Profiles:                             Private,Public
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain,Private
+Profiles:                             Private
+Profiles:                             Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Public
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Domain
+Profiles:                             Domain,Private
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Public
+Profiles:                             Private
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Private
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Private
+Profiles:                             Private
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Domain,Private
+Profiles:                             Domain,Public
+Profiles:                             Private,Public
+Profiles:                             Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Domain,Private,Public
+Profiles:                             Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain
+Profiles:                             Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Public
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Public
+Profiles:                             Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Domain,Private,Public
+Profiles:                             Domain,Private,Public
+Profiles:                             Private,Public
+Profiles:                             Domain,Private
+Profiles:                             Public
+Profiles:                             Domain
+Profiles:                             Domain
+Profiles:                             Private
+Profiles:                             Private
+Profiles:                             Public
+Profiles:                             Public
+Profiles:                             Public
+
+C:\Windows\System32>

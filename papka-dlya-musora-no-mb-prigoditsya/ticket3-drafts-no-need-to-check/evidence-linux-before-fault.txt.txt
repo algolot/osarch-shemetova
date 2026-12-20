@@ -1,0 +1,46 @@
+vita@lab01-ubuntu:~$ ping -c 4 ubuntu.com
+PING ubuntu.com (185.125.190.29) 56(84) bytes of data.
+64 bytes from website-content-cache-3.ps5.canonical.com (185.125.190.29): icmp_seq=1 ttl=64 time=113 ms
+64 bytes from website-content-cache-3.ps5.canonical.com (185.125.190.29): icmp_seq=2 ttl=64 time=122 ms
+64 bytes from website-content-cache-3.ps5.canonical.com (185.125.190.29): icmp_seq=3 ttl=64 time=119 ms
+64 bytes from website-content-cache-3.ps5.canonical.com (185.125.190.29): icmp_seq=4 ttl=64 time=113 ms
+
+--- ubuntu.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3026ms
+rtt min/avg/max/mdev = 112.785/116.814/122.424/4.038 ms
+
+=== win-netsh-interface.txt ===
+Admin State    State          Type             Interface Name
+-------------------------------------------------------------------------
+Enabled        Connected      Dedicated        Ethernet
+Disabled       Disconnected   Dedicated        Ethernet 2
+
+=== win-ipconfig.txt ===
+Host Name: DESKTOP-DOP72VO
+Ethernet adapter Ethernet:
+   Physical Address: 08-00-27-BC-A6-B1
+   DHCP Enabled: Yes
+   IPv4 Address: 10.0.2.15(Preferred)
+   Subnet Mask: 255.255.255.0
+   Default Gateway: 10.0.2.2
+   DHCP Server: 10.0.2.2
+   DNS Servers: 192.168.0.1, fd17:625c:f037:2::3
+
+=== win-route-print.txt ===
+Active Routes:
+0.0.0.0          0.0.0.0         10.0.2.2        10.0.2.15     25
+10.0.2.0    255.255.255.0         On-link         10.0.2.15    281
+
+=== win-ping.txt & windows-before-fault.txt ===
+ping 10.0.2.2 -> 0% loss (<1ms)
+ping 8.8.8.8 -> 0% loss (79-87ms)
+ping google.com -> 0% loss (89-108ms)
+
+=== win-nslookup.txt ===
+Server: UnKnown, Address: 192.168.0.1
+Name: google.com -> 173.194.220.100..138
+
+=== netsh advfirewall (profiles) ===
+Domain / Private / Public: State ON, Firewall Policy BlockInbound,AllowOutbound
+Rules present: File and Printer Sharing (SMB-In / SMB-Out / Restrictive), SMBDirect
+```[cite: 2, 6, 7, 8, 9, 10, 11]
