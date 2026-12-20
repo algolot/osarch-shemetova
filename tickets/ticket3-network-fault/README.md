@@ -3,7 +3,7 @@
 ## 1. What was asked
 
 
->From: Madina S. (Accounts) · Subject: internet not working on the new machines
+From: Madina S. (Accounts) · Subject: internet not working on the new machines
 
 >“The intern cannot open the shared folder and says the internet is broken. I checked on my machine and everything is fine. Both new computers have the problem. It was working on Friday. Please fix today, we have reporting.”
 
