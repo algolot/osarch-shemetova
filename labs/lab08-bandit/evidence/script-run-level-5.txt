@@ -1,4 +1,4 @@
-Script started on 2026-12-15 14:04:26+00:00 [COMMAND="./scripts/bandit.sh 5" TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="102" LINES="51"]
+Script started on 2026-12-22 06:21:57+00:00 [COMMAND="./scripts/bandit.sh 5" TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="102" LINES="51"]
 ./scripts/bandit.sh: line 19: ((: 10#level: value too great for base (error token is "10#level")
                          _                     _ _ _
                         | |__   __ _ _ __   __| (_) |_
@@ -10,7 +10,7 @@ Script started on 2026-12-15 14:04:26+00:00 [COMMAND="./scripts/bandit.sh 5" TER
                       This is an OverTheWire game server.
             More information on http://www.overthewire.org/wargames
 
-backend: gibson-0
+backend: gibson-1
 bandit5@bandit.labs.overthewire.org's password:
 
       ,----..            ,----,          .---.
@@ -100,4 +100,4 @@ bandit5@bandit:~$ exit
 logout
 Connection to bandit.labs.overthewire.org closed.
 
-Script done on 2026-12-15 14:05:26+00:00 [COMMAND_EXIT_CODE="0"]
+Script done on 2026-12-22 06:22:25+00:00 [COMMAND_EXIT_CODE="0"]
