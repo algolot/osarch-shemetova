@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-=======
-cd ~/labs/lab08-bandit
-cat <<'EOF' > scripts/bandit.sh
->>>>>>> aca1eb23d1bbc52b1a82a5d11d20de103b662661
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -29,9 +24,7 @@ fi
 user="bandit${level}"
 host="bandit.labs.overthewire.org"
 
-<<<<<<< HEAD
 ssh -p 2220 "${user}@${host}"
-=======
 ssh -p 2220 "${user}@${host}"
 EOF
 chmod +x scripts/bandit.sh
